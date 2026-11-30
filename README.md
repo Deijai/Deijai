@@ -86,7 +86,3 @@ func (a *Agent) Run(goal string) string {
     <img src="https://komarev.com/ghpvc/?username=deijai&label=Visitas&color=2f81f7&style=flat-square" alt="trophies" />
   </a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deijai&label=Visitas&color=2f81f7&style=flat-square" alt="views" />
-</p>
