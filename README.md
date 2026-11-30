@@ -18,7 +18,7 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🔭 Trabalhando atualmente com **Angular, Ionic, React, Flutter, Node e Java**
+- 🔭 Trabalhando atualmente com **React Native, Expo, Angular, Ionic, React, Flutter, Node e Java**
 - 🤖 Desenvolvo com **IA aplicada**: LLMs, agentes de IA, RAG, MCP, prompt/context engineering e automação com IA
 - 🌱 Estudando **Go** para back-ends de alta performance
 - 👯 Buscando colaborar em projetos **Open Source**
@@ -34,6 +34,14 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,sass,bootstrap,redux,ionic,flutter,dart,androidstudio" alt="frontend" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Expo_Router-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Router" />
 </p>
 
 **Back-end & Banco de dados**
