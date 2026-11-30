@@ -2,16 +2,16 @@
 <h3 align="center">Full Stack Developer · Mobile & Web</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Angular+%7C+React+%7C+Ionic+%7C+Flutter;Node.js+%7C+NestJS+%7C+Java+%2F+Spring;Open+Source+enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00DBFF&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Angular+%7C+React+%7C+Ionic+%7C+Flutter;Node.js+%7C+NestJS+%7C+Java+%2F+Spring;Open+Source+enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/deija%C3%AD-miranda-almeida-345784108/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:djairn18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://instagram.com/deijai.ma"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/djair.miranda"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://divklass.com.br/"><img src="https://img.shields.io/badge/Blog-divklass-111?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
-  <a href="https://deijai.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-deijai.github.io-5B8CFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/deija%C3%AD-miranda-almeida-345784108/"><img src="https://img.shields.io/badge/LinkedIn-14162A?style=for-the-badge&logo=linkedin&logoColor=00DBFF" alt="LinkedIn" /></a>
+  <a href="mailto:djairn18@gmail.com"><img src="https://img.shields.io/badge/Email-14162A?style=for-the-badge&logo=gmail&logoColor=00DBFF" alt="Email" /></a>
+  <a href="https://instagram.com/deij.ai"><img src="https://img.shields.io/badge/Instagram-14162A?style=for-the-badge&logo=instagram&logoColor=00DBFF" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/deijai.almeida"><img src="https://img.shields.io/badge/Facebook-14162A?style=for-the-badge&logo=facebook&logoColor=00DBFF" alt="Facebook" /></a>
+  <a href="https://divklass.com.br/"><img src="https://img.shields.io/badge/Blog-divklass-14162A?style=for-the-badge&logo=hashnode&logoColor=00DBFF" alt="Blog" /></a>
+  <a href="https://deijai.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-deijai.github.io-A44DFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
 </p>
 
 ---
@@ -37,11 +37,11 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
-  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
-  <img src="https://img.shields.io/badge/Expo_Router-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Router" />
+  <img src="https://img.shields.io/badge/React_Native-14162A?style=for-the-badge&logo=react&logoColor=00DBFF" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-14162A?style=for-the-badge&logo=expo&logoColor=00DBFF" alt="Expo" />
+  <img src="https://img.shields.io/badge/Zustand-14162A?style=for-the-badge&logoColor=00DBFF" alt="Zustand" />
+  <img src="https://img.shields.io/badge/TanStack_Query-14162A?style=for-the-badge&logo=reactquery&logoColor=00DBFF" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Expo_Router-14162A?style=for-the-badge&logo=expo&logoColor=00DBFF" alt="Expo Router" />
 </p>
 
 **Back-end & Banco de dados**
@@ -81,16 +81,16 @@ func (a *Agent) Run(goal string) string {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deijai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deijai&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deijai&title_color=00DBFF&text_color=F2F3FA&icon_color=A44DFF&bg_color=0A0B14&border_color=262A45&show_icons=true&count_private=true" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deijai&layout=compact&title_color=00DBFF&text_color=F2F3FA&bg_color=0A0B14&border_color=262A45" alt="top langs" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=deijai&theme=tokyonight&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com/?user=deijai&background=0A0B14&stroke=262A45&ring=00DBFF&fire=A44DFF&currStreakNum=F2F3FA&sideNums=F2F3FA&currStreakLabel=00DBFF&sideLabels=9AA0BD&dates=9AA0BD&border=262A45" alt="streak" />
 </p>
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://komarev.com/ghpvc/?username=deijai&label=Visitas&color=2f81f7&style=flat-square" alt="trophies" />
+    <img src="https://komarev.com/ghpvc/?username=deijai&label=Visitas&color=00DBFF&style=flat-square" alt="trophies" />
   </a>
 </p>
