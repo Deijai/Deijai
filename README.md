@@ -18,7 +18,8 @@
 ## 👨‍💻 Sobre mim
 
 - 🔭 Trabalhando atualmente com **Angular, Ionic, React, Flutter, Node e Java**
-- 🌱 Aprendendo **Go** e **IA aplicada**: LLMs, agentes de IA, RAG, MCP, prompt/context engineering e automação com IA
+- 🤖 Desenvolvo com **IA aplicada**: LLMs, agentes de IA, RAG, MCP, prompt/context engineering e automação com IA
+- 🌱 Estudando **Go** para back-ends de alta performance
 - 👯 Buscando colaborar em projetos **Open Source**
 - 📝 Escrevo artigos em [divklass.com.br](https://divklass.com.br/)
 - 💬 Pergunte-me sobre **Stack JS** (React, Angular, Ionic, Node)
@@ -39,13 +40,15 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring,php,graphql,mongodb,postgres,mysql,firebase" alt="backend" />
 </p>
 
-**Aprendendo agora 🚀**
+**IA aplicada 🤖**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,python,langchain,pytorch,tensorflow,kubernetes,redis,aws" alt="learning" />
+  <img src="https://skillicons.dev/icons?i=python,langchain,pytorch,tensorflow,redis" alt="ia" />
 </p>
 
-> Foco em IA aplicada: **agentes de IA**, **RAG** (embeddings + banco vetorial), **tool use / MCP**, **avaliação e observabilidade de LLMs**, **fine-tuning** básico, **IA em produção** (APIs, filas, custo/latência) e **Go** para back-ends e serviços de alta performance.
+> **Agentes de IA**, **RAG** (embeddings + banco vetorial), **tool use / MCP**, **avaliação e observabilidade de LLMs** e **IA em produção** (APIs, filas, custo/latência).
+
+**Estudando 🌱:** <img src="https://skillicons.dev/icons?i=go" height="24" alt="go" align="center" /> Go
 
 **DevOps & Ferramentas**
 
