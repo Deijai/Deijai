@@ -11,6 +11,7 @@
   <a href="https://instagram.com/deijai.ma"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.facebook.com/djair.miranda"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://divklass.com.br/"><img src="https://img.shields.io/badge/Blog-divklass-111?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
+  <a href="https://deijai.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-deijai.github.io-5B8CFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
 </p>
 
 ---
@@ -23,6 +24,7 @@
 - 👯 Buscando colaborar em projetos **Open Source**
 - 📝 Escrevo artigos em [divklass.com.br](https://divklass.com.br/)
 - 💬 Pergunte-me sobre **Stack JS** (React, Angular, Ionic, Node)
+- 🌐 Meu portfólio: [deijai.github.io](https://deijai.github.io)
 - 📂 Todos os meus projetos: [github.com/Deijai](https://github.com/Deijai)
 - ⚡ Curiosidade: **estou falando sério :)**
 
@@ -47,6 +49,18 @@
 </p>
 
 > **Agentes de IA**, **RAG** (embeddings + banco vetorial), **tool use / MCP**, **avaliação e observabilidade de LLMs** e **IA em produção** (APIs, filas, custo/latência).
+
+```go
+func (a *Agent) Run(goal string) string {
+    msgs := []Msg{{"user", goal}}
+    for {
+        reply := a.Think(msgs)    // LLM decide
+        if reply.Done { return reply.Text }
+        out := a.Call(reply.Tool) // tool / MCP
+        msgs = append(msgs, out)  // observa e repete
+    }
+}
+```
 
 **Estudando 🌱:** <img src="https://skillicons.dev/icons?i=go" height="24" alt="go" align="center" /> Go
 
