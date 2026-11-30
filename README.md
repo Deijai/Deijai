@@ -1,78 +1,68 @@
-<h1 align="center">Olá 👋, eu sou Deijaí Miranda Almeida</h1>
-<h3 align="center">Full Stack Developer · Mobile & Web</h3>
+Full Stack Developer · Mobile & Web
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Angular+%7C+React+%7C+Ionic+%7C+Flutter;Node.js+%7C+NestJS+%7C+Java+%2F+Spring;Open+Source+enthusiast" alt="Typing SVG" />
-</p>
+# Deijaí Miranda *Almeida*
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/deija%C3%AD-miranda-almeida-345784108/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:djairn18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://instagram.com/deijai.ma"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/djair.miranda"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://divklass.com.br/"><img src="https://img.shields.io/badge/Blog-divklass-111?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
-</p>
+Construo apps com Angular, Ionic, React, Flutter, Node e Java. Também desenvolvo com IA aplicada: agentes, RAG e MCP. Estudando Go.
 
----
+[GitHub @Deijai](https://github.com/Deijai) [LinkedIn](https://www.linkedin.com/in/deija%C3%AD-miranda-almeida-345784108/) [Blog divklass](https://divklass.com.br/)
 
-## 👨‍💻 Sobre mim
+agent.go
 
-- 🔭 Trabalhando atualmente com **Angular, Ionic, React, Flutter, Node e Java**
-- 🤖 Desenvolvo com **IA aplicada**: LLMs, agentes de IA, RAG, MCP, prompt/context engineering e automação com IA
-- 🌱 Estudando **Go** para back-ends de alta performance
-- 👯 Buscando colaborar em projetos **Open Source**
-- 📝 Escrevo artigos em [divklass.com.br](https://divklass.com.br/)
-- 💬 Pergunte-me sobre **Stack JS** (React, Angular, Ionic, Node)
-- 📂 Todos os meus projetos: [github.com/Deijai](https://github.com/Deijai)
-- ⚡ Curiosidade: **estou falando sério :)**
+```
+type Agent struct {
+    Model string
+    Tools []Tool
+}
 
-## 🛠️ Stack & Ferramentas
+func (a *Agent) Run(goal string) string {
+    msgs := []Msg{{"user", goal}}
+    for {
+        reply := a.Think(msgs)   // LLM
+        if reply.Done { return reply.Text }
+        out := a.Call(reply.Tool) // ação
+        msgs = append(msgs, out)  // observa
+    }
+}
+```
 
-**Front-end & Mobile**
+## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,sass,bootstrap,redux,ionic,flutter,dart,androidstudio" alt="frontend" />
-</p>
+O que uso no dia a dia, do front ao banco de dados.
 
-**Back-end & Banco de dados**
+### Front-end & Mobile
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring,php,graphql,mongodb,postgres,mysql,firebase" alt="backend" />
-</p>
+AngularReactIonicFlutterTypeScriptJavaScriptHTMLCSSSassBootstrapRedux
 
-**IA aplicada 🤖**
+### Back-end & Dados
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,langchain,pytorch,tensorflow,redis" alt="ia" />
-</p>
+Node.jsExpressNestJSJavaSpringPHPGraphQLMongoDBPostgreSQLFirebase
 
-> **Agentes de IA**, **RAG** (embeddings + banco vetorial), **tool use / MCP**, **avaliação e observabilidade de LLMs** e **IA em produção** (APIs, filas, custo/latência).
+### DevOps & Testes
 
-**Estudando 🌱:** <img src="https://skillicons.dev/icons?i=go" height="24" alt="go" align="center" /> Go
+GitDockerNginxLinuxAzureWebpackJasmineKarma
 
-**DevOps & Ferramentas**
+## IA aplicada
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,linux,azure,webpack,jasmine,karma" alt="devops" />
-</p>
+Agentes de IA que fazem trabalho de verdade, com LLMs, RAG e ferramentas conectadas.
 
-## 📊 GitHub Stats
+**1 · OBJETIVO**O usuário pede uma tarefa.
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deijai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deijai&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
-</p>
+**2 · LLM**O modelo decide o próximo passo.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=deijai&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
+**3 · TOOL / MCP**Chama API, banco ou arquivo.
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=deijai&theme=tokyonight&no-frame=true&column=7" alt="trophies" />
-  </a>
-</p>
+**4 · OBSERVA**Lê o resultado e volta ao passo 2.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deijai&label=Visitas&color=2f81f7&style=flat-square" alt="views" />
-</p>
+// o loop de um agente de IA, o mesmo que está no agent.go acima
+
+Agentes de IALLMsRAGEmbeddingsMCPTool usePrompt & context engineeringAvaliação de LLMsIA em produçãoGo (estudando)
+
+## Vamos conversar
+
+Pergunte sobre Stack JS (React, Angular, Ionic, Node) ou venha colaborar em Open Source.
+
+[GitHubgithub.com/Deijai](https://github.com/Deijai) [LinkedInDeijaí Miranda Almeida](https://www.linkedin.com/in/deija%C3%AD-miranda-almeida-345784108/) [Instagram@deijai.ma](https://instagram.com/deijai.ma) [Facebookdjair.miranda](https://www.facebook.com/djair.miranda) [Artigosdivklass.com.br](https://divklass.com.br/)
+
+E-mail: `djairn18@gmail.com`
+
+© Deijaí Miranda Almeida · feito com carinho e um loop de agente
