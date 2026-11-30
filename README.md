@@ -83,7 +83,7 @@ func (a *Agent) Run(goal string) string {
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=deijai&theme=tokyonight&no-frame=true&column=7" alt="trophies" />
+    <img src="https://komarev.com/ghpvc/?username=deijai&label=Visitas&color=2f81f7&style=flat-square" alt="trophies" />
   </a>
 </p>
 
